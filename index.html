@@ -132,27 +132,39 @@
         <!-- Preguntas frecuentes + Boletín-->
         <section id="faq" class="my-10 md:my-[120px] grid md:grid-cols-2 gap-3 mb-8">
             <section class="flex flex-col">
-                <div class="flex py-10 items-center justify-between border-b border-t border-muted">
-                    <h3>¿Cómo me registro en el servicio?</h3>
-                    <div class="justify-center mr-3">
-                        <p class="text-on-accent bg-accent py-1 px-1 rounded-pildora"><i class="fa-solid fa-circle-plus"></i></p>
-                    </div>
-                </div>
-                <div class="flex py-10 items-center justify-between border-b border-muted">
-                    <h3>¿Qué debo preparar antes de empezar?</h3>
-                    <div class="justify-center mr-3">
-                        <p class="text-on-accent bg-accent py-1 px-1 rounded-pildora"><i class="fa-solid fa-circle-plus"></i></p>
-                    </div>
-                </div>
-                <div class="flex py-10 items-center justify-between border-b border-muted">
-                    <h3>¿Mi empresa necesita un equipo técnico propio?</h3>
-                    <div class="justify-center mr-3">
-                        <p class="text-on-accent bg-accent py-1 px-1 rounded-pildora"><i class="fa-solid fa-circle-plus"></i></p>
-                    </div>
-                </div>
-            </section>
+                <!-- Pregunta 1 -->
+                <details class="border-t border-b border-muted">
+                    <summary class="flex justify-between items-center py-10 cursor-pointer">
+                        ¿Cómo me registro en el servicio?
+                        <i class="fa-solid fa-circle-plus text-accent"></i>
+                    </summary>
+                    <p class="text-muted pb-6">
+                        Déjanos tu correo y un asesor te contactará en menos de 24 horas.
+                    </p>
+                </details>
+    
+                <!-- Pregunta 2 -->
+                <details class="border-b border-muted">
+                    <summary class="flex justify-between items-center py-10 cursor-pointer">
+                        ¿Qué debo preparar antes de empezar?
+                        <i class="fa-solid fa-circle-plus text-accent"></i>
+                    </summary>
+                    <p class="text-muted pb-6">
+                        Acceso de lectura a tu repositorio y una breve descripción de tu producto.
+                    </p>
+                </details>
             
-
+                <!-- Pregunta 3 -->
+                <details class="border-b border-muted">
+                    <summary class="flex justify-between items-center py-10 cursor-pointer">
+                        ¿Mi empresa necesita un equipo técnico propio?
+                        <i class="fa-solid fa-circle-plus text-accent"></i>
+                    </summary>
+                    <p class="text-muted pb-6">
+                        No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.
+                    </p>
+                </details>
+            </section>
             
             <section class="flex flex-col gap-3 py-5 px-5"> 
                 <section class="flex flex-col gap-3">
@@ -169,7 +181,88 @@
         </section>
 
 
+        <!-- testimonios -->
+        <section id="testimonials" class="my-10 gap-3 mb-8">
+            <section class="grid md:grid-cols-2"> 
+                <div class="flex flex-col justify-between gap-5">
+                    <p class="border border-on-accent rounded-pildora w-fit py-1 px-1 text-accent bg-muted/20 py-1 px-2">Testimonios</p>
+                    <h2 class="font-bold text-4xl">Lo que dicen nuestros clientes</h2>
+                </div>
+                <div class="flex justify-end items-center">
+                    <div class="justify-center mr-3">
+                        <p class="text-muted hover:text-on-accent bg-muted/20 hover:bg-accent py-5 px-5 rounded-pildora"><i class="fa-solid fa-arrow-left-long"></i></p>
+                    </div>
+                    <div class="justify-center mr-3">
+                        <p class="text-muted hover:text-on-accent bg-muted/20 hover:bg-accent py-5 px-5 rounded-pildora""><i class="fa-solid fa-arrow-right-long"></i></p>
+                    </div>
+                </div>
+            </section>
 
+            <section class="grid grid-cols-1 md:grid-cols-3 gap-5 mt-10">
+                <!-- Testimonio 1 -->
+                <article class=" bg-surface hover:bg-accent hover:text-on-accent rounded-3xl p-6">
+                
+                    <header class="flex items-center gap-4 mb-5">
+                        <img class="!w-16 !h-16 rounded-full object-cover"
+                            src="assets/img/image.png" alt="Amelia Ortiz">
+                    
+                        <div>
+                            <h3 class="text-xl font-bold">Amelia Ortiz</h3>
+                            <p>Gerente general</p>
+                        </div>
+                    </header>
+                
+                    <blockquote class="text-muted">
+                        Encontraron en una semana problemas que llevábamos
+                        meses sin ver. El reporte fue clarísimo.
+                    </blockquote>
+                
+                </article>
+            
+                <!-- Testimonio 2 -->
+                <article class="bg-surface hover:bg-accent hover:text-on-accent rounded-3xl p-6">
+                
+                    <header class="flex items-center gap-4 mb-5">
+                        <img class="!w-16 !h-16 rounded-full object-cover"
+                            src="assets/img/image.png" alt="Jacobo Restrepo">
+                    
+                        <div>
+                            <h3 class="text-xl font-bold">Jacobo Restrepo</h3>
+                            <p>CTO</p>
+                        </div>
+                    </header>
+                
+                    <blockquote class="text-muted">
+                        Su revisión nos ayudó a lanzar la nueva versión sin
+                        incidentes. Ahora auditamos cada trimestre.
+                    </blockquote>
+                
+                </article>
+            
+                <!-- Testimonio 3 -->
+                <article class="bg-surface hover:bg-accent hover:text-on-accent rounded-3xl p-6">
+                
+                    <header class="flex items-center gap-4 mb-5">
+                        <img class="!w-16 !h-16 rounded-full object-cover"
+                            src="assets/img/image.png" alt="Mariana Quintero">
+                    
+                        <div>
+                            <h3 class="text-xl font-bold">Mariana Quintero</h3>
+                            <p>Líder de producto</p>
+                        </div>
+                    </header>
+                
+                    <blockquote class="text-muted">
+                        Por fin un reporte técnico que todo el equipo entiende.
+                        Las prioridades quedaron claras desde el día uno.
+                    </blockquote>
+                
+                </article>
+            
+            </section>
+
+
+        </section>
 
     </main>
 
