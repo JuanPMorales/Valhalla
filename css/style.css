@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+
+@layer base {
+  * {
+    font-family: "Poppins", sans-serif;
+    }
+    body {
+    background-color:#0D121C;
+    color: #FFFFFF;
+    }
+
+}

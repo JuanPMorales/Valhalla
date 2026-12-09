@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+    <!-- CDN tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <style type="text/tailwindcss">
+        @theme {
+            --color-bg: #0D121C;
+            --color-surface: #1C2333;
+            --color-footer: #1E293B;
+            --color-accent: #D6F98A;
+            --color-blanco: #FFFFFF;
+            --color-muted: #8A93A6;
+            --color-on-accent: #0D121C;
+            --color-error: #FF6B6B;
+            --font-sans: "Poppins", sans-serif;
+            --radius-pildora: 999px;
+            --radius-tarjeta: 24px;
+        }
+    </style>
+    <link rel="stylesheet" href="css/style.css">
+    <title>Altura Cowork</title>
+</head>
+<body>
+    <header id="#home" class="py-5 px-20 flex flex-col md:flex-row md:justify-between gap-3">
+        
+        <p class="text-accent text-lg font-bold">Valhalla</p>
+        
+
+        <nav>
+            <ul class="flex flex-col md:flex-row gap-5 text-muted">
+                <li class="hover:text-accent"><a href="#home">Inicio</a></li>
+                <li class="hover:text-accent"><a href="#about">Nosotros</a></li>
+                <li class="hover:text-accent"><a href="#spaces">Servicios</a></li>
+                <li class="hover:text-accent"><a href="#">Preguntas</a></li>
+                <li class="hover:text-accent"><a href="#">Testimonios</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="py-5 px-5 md:py-30 md:px-30">
+
+        <section class="text-center text-accent text-6xl">
+            <h1 class="font-bold">Soluciones inteligentes para hacer crecer</h1>
+            <p class="text-blanco">tu negocio en línea</p>
+
+            <p class="my-5 md:px-20 text-center font-normal text-muted text-lg">Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable.</p>
+        </section>
+
+        <form class="flex flex-col md:flex-row gap-3 items-center justify-center py-2 mb-3" action="#" method="post">
+            <div class="border border-accent rounded-full">
+                <input class="py-2 px-2 rounded-xl" type="email" id="correo" name="correo" placeholder="correo@ejemplo.com" required>
+                <button class="py-2 px-2 rounded-full bg-accent text-on-accent font-semibold hover:bg-amber-500" type="submit">Suscribirme</button>
+            </div>
+        </form>
+
+    </main>
+
+</body>
+</html>
