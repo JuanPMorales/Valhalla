@@ -30,7 +30,7 @@
     <title>Altura Cowork</title>
 </head>
 <body>
-    <header id="#home" class="py-5 px-20 flex flex-col md:flex-row md:justify-between gap-3">
+    <header id="home" class="py-5 px-20 flex flex-col md:flex-row md:justify-between gap-3">
         
         <p class="text-accent text-lg font-bold">Valhalla</p>
         
@@ -39,7 +39,7 @@
             <ul class="flex flex-col md:flex-row gap-5 text-muted">
                 <li class="hover:text-accent"><a href="#home">Inicio</a></li>
                 <li class="hover:text-accent"><a href="#about">Nosotros</a></li>
-                <li class="hover:text-accent"><a href="#spaces">Servicios</a></li>
+                <li class="hover:text-accent"><a href="#services">Servicios</a></li>
                 <li class="hover:text-accent"><a href="#">Preguntas</a></li>
                 <li class="hover:text-accent"><a href="#">Testimonios</a></li>
             </ul>
@@ -63,10 +63,12 @@
         </form>
 
         <!-- nosotros -->
-        <section id="#about" class="my-50 grid md:grid-cols-2 gap-3 mb-8">
+        <section id="about" class="my-10 md:my-50 grid md:grid-cols-2 gap-3 mb-8">
             <section class="flex flex-col justify-between gap-5"> 
-                <p class="border border-on-accent rounded-full w-fit py-1 px-1 text-accent bg-muted/20 py-1 px-2">Nosotros</p>
-                <h2 class="font-bold text-4xl">El mejor lugar para auditar tu software</h2>
+                <div>
+                    <p class="border border-on-accent rounded-full w-fit py-1 px-1 text-accent bg-muted/20 py-1 px-2">Nosotros</p>
+                    <h2 class="font-bold text-4xl">El mejor lugar para auditar tu software</h2>
+                </div>
                 <p class="text-muted">Combinamos revisiones humanas y herramientas automáticas para encontrar errores, vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos concretos para corregir.</p>
                 <a href="#services" class="bg-accent w-fit py-2 px-3 rounded-full text-on-accent font-semibold">Conoce más<i class="pl-1 fa-solid fa-arrow-right-long"></i></a>
             </section>
@@ -75,6 +77,49 @@
                 <img class="rounded-lg h-90 w-90 object-cover" src="assets/img/AlguienProgramando.png" alt="Imagen de una persona programando.">
             </div>
         </section>
+
+        <!-- Cómo funciona (servicios) -->
+        <section id="services" class="my-10 md:my-50 grid md:grid-cols-2 gap-3 mb-8">
+            <section class="flex flex-col gap-6">
+                <p class="border border-on-accent rounded-full w-fit py-1 px-1 text-accent bg-muted/20 py-1 px-2">Cómo funciona</p>
+                <h2 class="font-bold text-3xl">Acompañamos a equipos en toda Latinoamérica</h2>
+                <p class="text-muted">Startups, agencias y áreas de TI confían en nosotros para mantener su software sano mientras crecen.</p>
+            </section>
+
+            <!-- Tarjetas -->
+                <section class=" flex flex-col gap-3"> 
+                    <article class="flex py-5 px-5 ">
+                        <div class="justify-center mr-3">
+                            <p class="text-on-accent bg-accent py-5 px-5 rounded-full"><i class="fa-solid fa-wave-square"></i></p>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-3xl">Publicación</h3>
+                            <p>Planea, revisa y publica cada versión con controles de calidad automáticos.</p>
+                        </div>
+                    </article>
+                    <article class="flex py-5 px-5 ">
+                        <div class="justify-center mr-3">
+                            <p class="text-on-accent bg-accent py-5 px-5 rounded-full"><i class="fa-solid fa-diagram-project"></i></i></p>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-3xl">Analítica</h3>
+                            <p>Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
+                        </div>
+                    </article>
+                    <article class="flex py-5 px-5 ">
+                        <div class="justify-center mr-3">
+                            <p class="text-on-accent bg-accent py-5 px-5 rounded-full"><i class="fa-solid fa-diagram-successor"></i></p>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-3xl">Acompañamiento</h3>
+                            <p>Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.</p>
+                        </div>
+                    </article>
+                </section>
+        </section>
+
+        
+
 
     </main>
 
