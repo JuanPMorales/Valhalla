@@ -3,7 +3,7 @@
 
 @layer base {
   * {
-    font-family: "Poppins", sans-serif;
+    font-family: "Inter", sans-serif;
     }
 
     body {
@@ -17,3 +17,8 @@ html {
     scroll-behavior: smooth;
     }
     
+
+img {
+  height: 20rem;
+  width: 20rem;
+}
